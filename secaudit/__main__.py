@@ -1,0 +1,6 @@
+"""Allow executing SecConfig Auditor via `python -m secaudit`."""
+
+from .cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

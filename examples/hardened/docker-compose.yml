@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    networks:
+      - app-net
+    cap_drop:
+      - ALL
+  db:
+    image: postgres:16-alpine
+    networks:
+      - app-net
+    ports:
+      - "127.0.0.1:5432:5432"
+
+networks:
+  app-net:
+    driver: bridge

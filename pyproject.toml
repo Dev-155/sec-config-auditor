@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec-config-auditor"
+version = "1.0.0"
+description = "Static security & CIS Docker Benchmark auditor for Dockerfiles, Compose configs, and secrets with SARIF 2.1.0 export."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+secaudit = "secaudit.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
